@@ -41,7 +41,7 @@ def _ass_time(t):
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-def make_ass(scenes, durs, path, words_per_chunk=3):
+def make_ass(scenes, durs, path, words_per_chunk=3, font="Nirmala UI"):
     """Captions: chunks of N words timed proportionally to characters inside each scene."""
     head = f"""[Script Info]
 ScriptType: v4.00+
@@ -50,7 +50,7 @@ PlayResY: {H}
 
 [V4+ Styles]
 Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Italic,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV
-Style: Default,DejaVu Sans,86,&H00FFFFFF,&H00000000,&H80000000,1,0,1,6,2,2,60,60,480
+Style: Default,{font},86,&H00FFFFFF,&H00000000,&H80000000,1,0,1,6,2,2,60,60,480
 
 [Events]
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
@@ -69,7 +69,7 @@ Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
     Path(path).write_text(head + "\n".join(lines), encoding="utf-8")
 
 
-def build(scenes, audio_path, out_path, workdir):
+def build(scenes, audio_path, out_path, workdir, font="Nirmala UI"):
     workdir = Path(workdir)
     workdir.mkdir(parents=True, exist_ok=True)
     total = duration(audio_path) + 0.4
@@ -93,7 +93,7 @@ def build(scenes, audio_path, out_path, workdir):
     lst = workdir / "list.txt"
     lst.write_text("".join(f"file '{s.resolve()}'\n" for s in segs))
     ass = workdir / "subs.ass"
-    make_ass(scenes, durs, ass)
+    make_ass(scenes, durs, ass, font=font)
     # run inside workdir so the subtitles filter gets a plain relative path
     subprocess.run(
         ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst.name,

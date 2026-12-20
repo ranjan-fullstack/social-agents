@@ -6,6 +6,7 @@ niche: "restaurant management / billing software (POS) for small and mid-size re
 audience: "restaurant, cafe, bakery, sweet shop and cloud-kitchen owners and managers in Odisha, India"
 language: "hi"            # Hindi/Hinglish: edge-tts has no Odia voice (see README). Use "en" for English.
 tts_voice: "hi-IN-MadhurNeural"   # alternatives: hi-IN-SwaraNeural (female), en-IN-PrabhatNeural (English)
+caption_font: "Nirmala UI"   # Windows Hindi font. Linux/GitHub Actions: "Noto Sans Devanagari"
 tone: "friendly, practical, simple everyday words, like advice from a fellow restaurant owner"
 usp:                      # TODO: replace with your real features - do not leave unverified claims
   - "Fast billing and KOT for dine-in, takeaway and delivery"

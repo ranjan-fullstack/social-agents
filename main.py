@@ -67,7 +67,8 @@ def main():
     log("Voice (edge-tts)")
     audio = voice.synthesize(script["voiceover"], biz["tts_voice"], run_dir / "voice.mp3")
     log("Editor (FFmpeg)")
-    video = editor.build(script["scenes"], audio, run_dir / "final.mp4", run_dir / "work")
+    video = editor.build(script["scenes"], audio, run_dir / "final.mp4", run_dir / "work",
+                         font=biz.get("caption_font", "Nirmala UI"))
     log(f"Video ready: {video}")
 
     if a.dry_run:
