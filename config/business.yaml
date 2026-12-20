@@ -1,0 +1,26 @@
+# Business Info "brain" - every agent reads this.
+name: "Appzets Billing"
+website: "app.appzetsbilling.com"
+one_liner: "Restaurant management and billing software for restaurants, cafes and cloud kitchens"
+niche: "restaurant management / billing software (POS) for small and mid-size restaurants in Odisha"
+audience: "restaurant, cafe, bakery, sweet shop and cloud-kitchen owners and managers in Odisha, India"
+language: "hi"            # Hindi/Hinglish: edge-tts has no Odia voice (see README). Use "en" for English.
+tts_voice: "hi-IN-MadhurNeural"   # alternatives: hi-IN-SwaraNeural (female), en-IN-PrabhatNeural (English)
+tone: "friendly, practical, simple everyday words, like advice from a fellow restaurant owner"
+usp:                      # TODO: replace with your real features - do not leave unverified claims
+  - "Fast billing and KOT for dine-in, takeaway and delivery"
+  - "Inventory, stock and daily sales reports in one place"
+  - "Easy to learn for staff, built for Indian restaurants (GST billing)"
+call_to_action: "Free demo ke liye app.appzetsbilling.com par jaayein aur follow karein"
+keywords:
+  - "restaurant billing software"
+  - "restaurant management tips"
+  - "restaurant owner tips India"
+  - "cafe business tips"
+  - "restaurant POS"
+avoid:
+  - "unverified claims or guaranteed profit numbers"
+  - "naming or insulting competitors"
+  - "fake testimonials"
+video_length_seconds: 40
+hashtags: ["#shorts", "#restaurantbusiness", "#restaurantowner", "#billingsoftware", "#odisha"]

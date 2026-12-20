@@ -1,0 +1,10 @@
+# YouTube channel IDs (start with UC...). Find: open channel -> About -> Share -> Copy channel ID
+# Steps below are skipped automatically until real IDs are filled in.
+channels:
+  - id: "UCxxxxxxxxxxxxxxxxxxxxxx"   # TODO: Petpooja channel ID
+    name: "Petpooja"
+  - id: "UCxxxxxxxxxxxxxxxxxxxxxx"   # TODO: TM Bill channel ID (if it has a channel)
+    name: "TM Bill"
+  # Tip: also add popular restaurant-business creators in India for viral topic ideas
+shorts_only: true
+lookback_hours: 24
